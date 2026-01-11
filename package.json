@@ -1,0 +1,20 @@
+{
+  "name": "moeilive",
+  "version": "1.0.0",
+  "description": "TikTok NPC Live Streaming System for น้องเหมย",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["tiktok", "npc", "livestream"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3",
+    "tiktok-live-connector": "^2.1.1-beta1"
+  }
+}

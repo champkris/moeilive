@@ -1,0 +1,91 @@
+{
+  "gifts": {
+    "Rose": {
+      "video": "rose.mp4",
+      "audio": "rose.mp3",
+      "priority": 1,
+      "description": "ขอบคุณสำหรับดอกกุหลาบค่ะ"
+    },
+    "Ice Cream Cone": {
+      "video": "icescream.mp4",
+      "audio": "icescream.mp3",
+      "priority": 2,
+      "description": "Ice cream so good!"
+    },
+    "Finger Heart": {
+      "video": "heart.mp4",
+      "audio": "heart.mp3",
+      "priority": 1,
+      "description": "หัวใจให้เลย"
+    },
+    "TikTok": {
+      "video": "tiktok.mp4",
+      "audio": "tiktok.mp3",
+      "priority": 3,
+      "description": "TikTok TikTok!"
+    },
+    "Drama Queen": {
+      "video": "drama.mp4",
+      "audio": "drama.mp3",
+      "priority": 5,
+      "description": "Drama queen moment!"
+    },
+    "Galaxy": {
+      "video": "galaxy.mp4",
+      "audio": "galaxy.mp3",
+      "priority": 10,
+      "description": "OMG Galaxy! ขอบคุณมากๆ เลยค่ะ"
+    },
+    "Universe": {
+      "video": "universe.mp4",
+      "audio": "universe.mp3",
+      "priority": 15,
+      "description": "Universe! รักมากๆ เลยค่ะ"
+    },
+    "Lion": {
+      "video": "lion.mp4",
+      "audio": "lion.mp3",
+      "priority": 8,
+      "description": "Roar! สิงโตมาแล้ว"
+    }
+  },
+  "idles": [
+    { "video": "idle1.mp4", "weight": 3 },
+    { "video": "idle2.mp4", "weight": 2 },
+    { "video": "idle3.mp4", "weight": 2 },
+    { "video": "idle4.mp4", "weight": 1 },
+    { "video": "idle_dance.mp4", "weight": 1 },
+    { "video": "idle_wave.mp4", "weight": 1 }
+  ],
+  "events": {
+    "follow": {
+      "video": "follow.mp4",
+      "audio": "follow.mp3",
+      "priority": 2,
+      "description": "ขอบคุณที่ติดตามค่ะ"
+    },
+    "share": {
+      "video": "share.mp4",
+      "audio": "share.mp3",
+      "priority": 3,
+      "description": "ขอบคุณที่แชร์ค่ะ"
+    },
+    "join": {
+      "video": "welcome.mp4",
+      "audio": "welcome.mp3",
+      "priority": 1,
+      "description": "ยินดีต้อนรับค่ะ"
+    }
+  },
+  "defaultGift": {
+    "video": "default_gift.mp4",
+    "audio": "default_gift.mp3",
+    "priority": 1,
+    "description": "ขอบคุณสำหรับของขวัญค่ะ"
+  },
+  "settings": {
+    "idleIntervalMs": 8000,
+    "actionQueueMaxSize": 10,
+    "priorityDecayMs": 5000
+  }
+}

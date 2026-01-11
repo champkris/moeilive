@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>น้องเหมย NPC Live</title>
+  <link rel="stylesheet" href="/css/player.css?v=6">
+</head>
+<body>
+  <div id="app">
+    <!-- Video Player (main display for OBS) -->
+    <div id="video-container">
+      <!-- Double buffered video for seamless playback -->
+      <video id="video-a" class="video-player active" autoplay muted playsinline></video>
+      <video id="video-b" class="video-player hidden" autoplay muted playsinline></video>
+
+      <!-- Overlay for gift notifications -->
+      <div id="gift-overlay" class="hidden">
+        <div class="gift-notification">
+          <span class="gift-username"></span>
+          <span class="gift-text">sent</span>
+          <span class="gift-name"></span>
+          <span class="gift-count"></span>
+        </div>
+      </div>
+
+      <!-- Action description overlay -->
+      <div id="action-overlay" class="hidden">
+        <p class="action-text"></p>
+      </div>
+
+      <!-- Sound Control -->
+      <div id="sound-control">
+        <button id="btn-enable-sound" class="sound-btn">Enable Sound</button>
+        <span id="sound-status" class="hidden"></span>
+      </div>
+
+      <!-- Panel Toggle Button -->
+      <button id="panel-toggle" title="Toggle Control Panel">
+        <span class="toggle-icon">⚙️</span>
+      </button>
+    </div>
+
+    <!-- Control Panel (collapsible) -->
+    <div id="control-panel" class="collapsed">
+      <div class="panel-header">
+        <h1>🎀 น้องเหมย NPC Control</h1>
+        <div id="connection-status" class="status-disconnected">
+          <span class="status-dot"></span>
+          <span class="status-text">Disconnected</span>
+        </div>
+      </div>
+
+      <div class="controls-grid">
+        <!-- TikTok Connection -->
+        <div class="control-section">
+          <h2>TikTok Connection</h2>
+          <div class="input-group">
+            <input type="text" id="tiktok-username" placeholder="@username (without @)">
+            <button id="btn-connect">Connect</button>
+            <button id="btn-disconnect" class="hidden">Disconnect</button>
+          </div>
+          <div id="viewer-count" class="hidden">
+            <span>👁️ Viewers: </span><span id="viewer-number">0</span>
+          </div>
+        </div>
+
+        <!-- Test Controls -->
+        <div class="control-section">
+          <h2>🧪 Test Gifts</h2>
+          <div class="test-buttons">
+            <button class="test-btn" data-gift="Rose">🌹 Rose</button>
+            <button class="test-btn" data-gift="Ice Cream Cone">🍦 Ice Cream</button>
+            <button class="test-btn" data-gift="Finger Heart">💗 Heart</button>
+            <button class="test-btn" data-gift="Galaxy">🌌 Galaxy</button>
+            <button class="test-btn" data-gift="Universe">🌍 Universe</button>
+            <button class="test-btn" data-gift="Lion">🦁 Lion</button>
+          </div>
+        </div>
+
+        <!-- Action Queue -->
+        <div class="control-section">
+          <h2>📋 Action Queue</h2>
+          <div id="current-action">
+            <strong>Now Playing:</strong>
+            <span id="current-action-text">None</span>
+          </div>
+          <ul id="action-queue"></ul>
+        </div>
+
+        <!-- Chat Preview -->
+        <div class="control-section">
+          <h2>💬 Live Chat</h2>
+          <div id="chat-container">
+            <ul id="chat-messages"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/player.js?v=6"></script>
+</body>
+</html>
